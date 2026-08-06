@@ -14,7 +14,7 @@ class DataStorage:
 
         if not self.FILE_PATH.exists():
             self.pushData({
-                "Tasks" : []
+                "Tasks" : {}
             })
 
     def pullData(self):
